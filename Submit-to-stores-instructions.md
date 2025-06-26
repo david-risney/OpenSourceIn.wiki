@@ -1,3 +1,9 @@
+# Validation
+
+1. In root of repo, run `http-server .`
+2. In browser open http://[127.0.0.1:8080/test/test.html](http://127.0.0.1:8080/test/test.html)
+3. After it runs validate it all passes.
+
 # Preparation
 
 1. Increase the manifest.json's version number
@@ -7,11 +13,8 @@
 
 1. Navigate to https://partner.microsoft.com/en-us/dashboard/microsoftedge/ and select the package, and click `Update`
 3. Choose 'replace' and select `extension.zip` from the root of repo.
-
-Note: [store URL](https://microsoftedge.microsoft.com/addons/detail/opensourcein/jkaelfleefdopjfbkdkdmdndcdlhnnoe)
-
-
-# Validation instructions
+4. Choose Save and Continue / Publish.
+5. When asked for validation instructions use these:
 
 ```
 1. Clone a git repo of a github project (eg https://github.com/david-risney/OpenSourceIn)
@@ -22,3 +25,14 @@ Note: [store URL](https://microsoftedge.microsoft.com/addons/detail/opensourcein
 6. Install VS Code.
 7. Switch to the tab for the GitHub project source file and press the extension toolbar button. That file should open in VS Code.
 ```
+
+Note: [store URL](https://microsoftedge.microsoft.com/addons/detail/opensourcein/jkaelfleefdopjfbkdkdmdndcdlhnnoe)
+
+
+
+# Chrome Store Submission
+
+1. Navigate to https://chrome.google.com/webstore/devconsole/, select the extension, click on 'Package' on the left.
+2. Click 'Upload new package'
+3. Select the extension.zip
+4. On the Store Listing page, press 'Submit for review'
