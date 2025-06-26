@@ -1,0 +1,24 @@
+# Preparation
+
+1. Increase the manifest.json's version number
+2. In root of repo run `npm run zip`
+
+# Edge Store Submission
+
+1. Navigate to https://partner.microsoft.com/en-us/dashboard/microsoftedge/ and select the package, and click `Update`
+3. Choose 'replace' and select `extension.zip` from the root of repo.
+
+Note: [store URL](https://microsoftedge.microsoft.com/addons/detail/opensourcein/jkaelfleefdopjfbkdkdmdndcdlhnnoe)
+
+
+# Validation instructions
+
+```
+1. Clone a git repo of a github project (eg https://github.com/david-risney/OpenSourceIn)
+2. Install the extension in the browser. The options page should open in a new tab.
+3. Open a new tab to a github page for the source file from the project you cloned (eg https://github.com/david-risney/OpenSourceIn/blob/main/readme.md)
+4. Switch back to the extension options page and press the 'Auto Add Projects From Tabs' button. A new Project entry should be added for the GitHub project above.
+5. Change the `Local File Path:` value to the path to your cloned git repo
+6. Install VS Code.
+7. Switch to the tab for the GitHub project source file and press the extension toolbar button. That file should open in VS Code.
+```
