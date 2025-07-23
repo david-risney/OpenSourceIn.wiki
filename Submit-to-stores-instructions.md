@@ -28,11 +28,11 @@
 
 Note: [store URL](https://microsoftedge.microsoft.com/addons/detail/opensourcein/jkaelfleefdopjfbkdkdmdndcdlhnnoe)
 
-
-
 # Chrome Store Submission
 
 1. Navigate to https://chrome.google.com/webstore/devconsole/, select the extension, click on 'Package' on the left.
 2. Click 'Upload new package'
 3. Select the extension.zip
 4. On the Store Listing page, press 'Submit for review'
+
+Note: [store URL](https://chromewebstore.google.com/detail/opensourcein/femnmjnlfmmciojfjamifmfjookonhdl)
